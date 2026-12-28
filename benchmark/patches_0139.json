@@ -1,0 +1,242 @@
+{
+ "about": "The twelve test patches on PHerc 0139: 115 x 115 nodes of a traced loop each, chosen by lot and by program before the first test.",
+ "map": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+ "mesh": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/{segment}/mesh/{id}-on-20250728140407-9.362um-t2.tifxyz",
+ "segments": {
+  "23": "20260311000000-w023_202603112281",
+  "24": "20260215000000-w024_2026021572",
+  "25": "20250108000000-w025_2025010863",
+  "26": "20250108000001-w026_2025010854",
+  "27": "20250108000002-w027_2025010845",
+  "28": "20250108000003-w028_2025010836",
+  "29": "20250108000004-w029_2025010827",
+  "50": "20260302000001-w050_2026030220",
+  "51": "20260306000001-w051_2026030600",
+  "52": "20260227000000-w052_2026022705",
+  "53": "20260220000000-w053_2026022021",
+  "54": "20260206000002-w054_2026020617",
+  "55": "20251226000000-w055_2025122611",
+  "56": "20260115000001-w056_2026011514",
+  "57": "20260127000000-w057_2026012713",
+  "58": "20260210000000-w058_2026021020",
+  "59": "20250223000000-w059_2025022312"
+ },
+ "patches": [
+  {
+   "name": "S01",
+   "start_loop": 53,
+   "rows": [
+    115,
+    230
+   ],
+   "columns": [
+    345,
+    460
+   ],
+   "tested": {
+    "step_1": 0.924,
+    "blind_1": 0.491,
+    "step_2": 0.656,
+    "blind_2": 0.34
+   }
+  },
+  {
+   "name": "S02",
+   "start_loop": 23,
+   "rows": [
+    115,
+    230
+   ],
+   "columns": [
+    115,
+    230
+   ],
+   "tested": {
+    "step_1": 0.942,
+    "blind_1": 0.369,
+    "step_2": 0.971,
+    "blind_2": 0.208
+   }
+  },
+  {
+   "name": "S03",
+   "start_loop": 51,
+   "rows": [
+    0,
+    115
+   ],
+   "columns": [
+    115,
+    230
+   ],
+   "tested": {
+    "step_1": 0.846,
+    "blind_1": 0.841,
+    "step_2": 0.743,
+    "blind_2": 0.609
+   }
+  },
+  {
+   "name": "S04",
+   "start_loop": 27,
+   "rows": [
+    0,
+    115
+   ],
+   "columns": [
+    115,
+    230
+   ],
+   "tested": {
+    "step_1": 0.976,
+    "blind_1": 0.604,
+    "step_2": 0.888,
+    "blind_2": 0.384
+   }
+  },
+  {
+   "name": "S05",
+   "start_loop": 53,
+   "rows": [
+    230,
+    345
+   ],
+   "columns": [
+    115,
+    230
+   ],
+   "tested": {
+    "step_1": 0.827,
+    "blind_1": 0.65,
+    "step_2": 0.651,
+    "blind_2": 0.486
+   }
+  },
+  {
+   "name": "S06",
+   "start_loop": 26,
+   "rows": [
+    230,
+    345
+   ],
+   "columns": [
+    115,
+    230
+   ],
+   "tested": {
+    "step_1": 0.878,
+    "blind_1": 0.426,
+    "step_2": 0.823,
+    "blind_2": 0.247
+   }
+  },
+  {
+   "name": "S07",
+   "start_loop": 56,
+   "rows": [
+    115,
+    230
+   ],
+   "columns": [
+    230,
+    345
+   ],
+   "tested": {
+    "step_1": 0.967,
+    "blind_1": 0.415,
+    "step_2": 0.95,
+    "blind_2": 0.288
+   }
+  },
+  {
+   "name": "S08",
+   "start_loop": 50,
+   "rows": [
+    115,
+    230
+   ],
+   "columns": [
+    0,
+    115
+   ],
+   "tested": {
+    "step_1": 0.815,
+    "blind_1": 0.626,
+    "step_2": 0.709,
+    "blind_2": 0.453
+   }
+  },
+  {
+   "name": "S09",
+   "start_loop": 57,
+   "rows": [
+    0,
+    115
+   ],
+   "columns": [
+    230,
+    345
+   ],
+   "tested": {
+    "step_1": 0.902,
+    "blind_1": 0.631,
+    "step_2": 0.86,
+    "blind_2": 0.355
+   }
+  },
+  {
+   "name": "S10",
+   "start_loop": 57,
+   "rows": [
+    115,
+    230
+   ],
+   "columns": [
+    0,
+    115
+   ],
+   "tested": {
+    "step_1": 0.837,
+    "blind_1": 0.695,
+    "step_2": 0.694,
+    "blind_2": 0.451
+   }
+  },
+  {
+   "name": "S11",
+   "start_loop": 56,
+   "rows": [
+    230,
+    345
+   ],
+   "columns": [
+    345,
+    460
+   ],
+   "tested": {
+    "step_1": 0.793,
+    "blind_1": 0.684,
+    "step_2": 0.84,
+    "blind_2": 0.438
+   }
+  },
+  {
+   "name": "S12",
+   "start_loop": 54,
+   "rows": [
+    115,
+    230
+   ],
+   "columns": [
+    115,
+    230
+   ],
+   "tested": {
+    "step_1": 0.728,
+    "blind_1": 0.78,
+    "step_2": 0.524,
+    "blind_2": 0.631
+   }
+  }
+ ]
+}
