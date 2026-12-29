@@ -198,6 +198,6 @@ on the 13 others (12 right). The twelve test patches lie on loops 23 to 27 and 5
 - The strip crop1711 of PHerc 0211 is by **Priyank Aranke** (CC BY-NC 4.0). It isn't shipped here.
 - tifxyz is the format of the Challenge's VC3D.
 - This tool was written and tested with the help of AI (Claude).
-- More from the same work: [painted-ink](https://github.com/kamenlevi/painted-ink),
+- More from the same work: [painted-ink](https://github.com/kamenlevi/synthetic-ink/tree/main/mixed-ink),
   [ink-lookalikes](https://github.com/kamenlevi/ink-lookalikes),
   [herculaneum-lab-notes](https://github.com/kamenlevi/herculaneum-lab-notes).
